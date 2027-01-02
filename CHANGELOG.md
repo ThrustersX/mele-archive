@@ -2,6 +2,14 @@
 
 All notable updates to the published [MELE Formula Archive](https://thrustersx.github.io/mele-archive/) (`MELE_Formula_Archive.html`).
 
+## [v1.2.1] — 2027-01-02 — Minimal Header Dot Online Indicator
+
+- UI Redesign: Replaced the inline page-metadata text and sidebar footer online counter with a tiny calm green dot next to Search in the header (works on both desktop and mobile Row 1).
+- Zero Text at Rest: Shows only the subtle 6px green dot when 2+ reviewers are online; hovering (desktop), focusing (keyboard), or tapping (mobile, auto-closes after 3.2s / outside-click / Esc) reveals the compact 'N online' popover.
+- Auto-Hide When Solo: Remains completely hidden whenever only 1 visitor is online (or offline / unreachable); existing anonymous heartbeat backend is unchanged.
+- Build & QA: 51 topics, 209 subtopics, 575 formulas, 22 reference tables, 183 procedural CAD diagrams; verified solo hidden, 2-online dot-only/popover across Light, Dark, OLED, and mobile 390×844 with 0 console or KaTeX errors and 0px overflow.
+- Artifact: `MELE_Formula_Archive.html` (3,838.9 KB)
+
 ## [v1.2.0] — 2027-01-02 — Discreet Live Online Counter (Hidden When Solo)
 
 - Live Presence: Added a discreet monochrome online counter (· ● N online) beside the page metadata and in the sidebar footer, backed by anonymous 90s heartbeats on the existing Cloudflare Worker + D1 backend.
