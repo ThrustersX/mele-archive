@@ -2,6 +2,15 @@
 
 All notable updates to the published [MELE Formula Archive](https://thrustersx.github.io/mele-archive/) (`MELE_Formula_Archive.html`).
 
+## [v1.2.0] — 2027-01-02 — Discreet Live Online Counter (Hidden When Solo)
+
+- Live Presence: Added a discreet monochrome online counter (· ● N online) beside the page metadata and in the sidebar footer, backed by anonymous 90s heartbeats on the existing Cloudflare Worker + D1 backend.
+- Auto-Hide When Solo: Both indicators stay completely hidden whenever only 1 visitor is online (or when offline / unreachable), appearing only when 2 or more reviewers are studying simultaneously.
+- Multi-Tab Deduplication & Privacy: Deduplicates multiple open tabs per browser via sessionStorage tab tracking and localStorage cache sharing, uses text/plain beacons (zero CORS preflights), and stores only random ephemeral session IDs with zero personal data or logging.
+- Layout Polish: Switched desktop sidebar top/height to a dynamic --header-h CSS variable so the sidebar footer stays cleanly aligned across wrapped header breakpoints.
+- Build & QA: 51 topics, 209 subtopics, 575 formulas, 22 reference tables, 183 procedural CAD diagrams; verified 1-online hidden vs 2-online visible across Light, Dark, and OLED themes and mobile 390×844 with 0 console or KaTeX errors and 0px overflow.
+- Artifact: `MELE_Formula_Archive.html` (3,837.0 KB)
+
 ## [v1.1.0] — 2027-01-02 — Cross-Device Cloud Sync (Private Sync Code & QR Pairing)
 
 - Cloud Sync: Added end-to-end encrypted cross-device sync (Cloudflare Worker + D1) with zero login required — each visitor gets an isolated private 80-bit Sync Code (MELE-XXXX-XXXX-XXXX-XXXX).
